@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ===== SEO: edit the title, description and social preview here ===== -->
+<title>Muhammad Moazam Shabbir | Administrative Officer &amp; Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Muhammad Moazam Shabbir, Administrative Officer and Computer Science student in Lahore. Office operations, IT support administration, Microsoft 365 and full-stack web development.">
+<meta name="author" content="Muhammad Moazam Shabbir">
+<meta name="theme-color" content="#000000">
+<!-- Browser-tab icon (blue "M" on black). EDIT: replace with your own icon file if you like -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='700' font-size='38' text-anchor='middle' fill='%23448FC6'%3EM%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muhammad Moazam Shabbir | Portfolio">
+<meta property="og:description" content="Office operations, IT support administration, Microsoft 365 and full-stack web development.">
+<meta property="og:image" content="assets/moazam-avatar.jpg">
+
+<!-- Fonts: Sora (headings), Geist (text), Geist Mono (small labels) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Preloader ===== -->
+<div id="preloader" aria-hidden="true">
+  <div class="pre-logo">MS</div>
+  <div class="pre-line"><i></i></div>
+  <div class="pre-count">Loading <span id="preCount">0</span>%</div>
+</div>
+
+<!-- ===== Atmosphere: 3D canvas, shade, vignette, cursor ===== -->
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="shade" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"><span></span></div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ===== Navigation ===== -->
+<header class="nav" id="nav">
+  <a class="brand" href="#hero" aria-label="Muhammad Moazam Shabbir, back to top"><b>MS</b><span>Muhammad Moazam</span></a>
+  <nav class="nav-links" id="navLinks" aria-label="Main">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#services">Services</a>
+    <a href="#work">Project</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-primary btn-sm hire" href="#contact"><span>Hire Me</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks" hidden></button>
+</header>
+
+<main id="main">
+
+<!-- ================= 1. HERO ================= -->
+<section class="hero" id="hero" data-scene="0">
+  <div class="hero-copy">
+    <p class="status" data-hero><i></i>Open to work</p>
+    <p class="label left" data-hero>Hi, I&apos;m</p>
+    <!-- EDIT: your name -->
+    <h1>
+      <span class="line" data-split data-hero-title>Muhammad Moazam</span>
+      <span class="line" data-split data-hero-title><em>Shabbir</em></span>
+    </h1>
+    <!-- EDIT: the roles that type themselves out (data-roles, separated by |) -->
+    <p class="typed" data-hero><span id="typed" data-roles="Administrative Officer|IT Support Administrator|Full-Stack Developer|Computer Science Student">Administrative Officer</span><i class="caret"></i></p>
+    <!-- EDIT: your tagline -->
+    <p class="lede" data-hero>I keep offices running and I build for the web: office operations, IT support, Microsoft 365 and full-stack development, from Lahore, Pakistan.</p>
+    <div class="cta" data-hero>
+      <a class="btn btn-primary magnetic" href="#work"><span>View Project</span></a>
+      <a class="btn btn-secondary magnetic" href="#contact"><span>Get in Touch</span></a>
+      <a class="sq" href="https://www.linkedin.com/in/muhammadmoazam-shabbir" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5 9v10M5 5v.5M10 19v-6a3.5 3.5 0 0 1 7 0v6M10 9v10"/></svg></a>
+      <a class="sq" href="mailto:moazam.cyberops@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="m3 8 9 6 9-6"/></svg></a>
+      <a class="sq" href="https://wa.me/923240456320" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19L4 20z"/><path d="M9.5 9.5c0 3 2 5 5 5"/></svg></a>
+    </div>
+    <div class="minis" data-hero>
+      <a class="mini card" href="#services">
+        <svg class="ico" viewBox="0 0 32 32"><path d="M5 27V9l11-5 11 5v18M5 27h22M12 27v-7h8v7M11 13h2M19 13h2"/></svg>
+        <b>Office Operations</b><span>Records, scheduling, procurement</span>
+      </a>
+      <a class="mini card" href="#services">
+        <svg class="ico" viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="16" rx="2"/><path d="M11 27h10M16 22v5M10 12l3 3-3 3M16 18h5"/></svg>
+        <b>IT Support</b><span>First-line help, asset records</span>
+      </a>
+      <a class="mini card" href="#work">
+        <svg class="ico" viewBox="0 0 32 32"><path d="m11 10-7 6 7 6M21 10l7 6-7 6M18 6l-4 20"/></svg>
+        <b>Web Development</b><span>React, Node.js, MongoDB</span>
+      </a>
+    </div>
+  </div>
+  <!-- EDIT: hero photo (circular). Replace the file in assets/ or change the src -->
+  <div class="avatar" data-hero>
+    <img src="assets/moazam-avatar.jpg" alt="Portrait of Muhammad Moazam Shabbir" width="340" height="340">
+  </div>
+  <a class="scroll-cue" href="#about" data-hero><span>Scroll</span><i></i></a>
+</section>
+
+<!-- ================= 2. ABOUT ================= -->
+<section class="section" id="about" data-scene="1">
+  <div class="container">
+    <header class="head">
+      <p class="label" data-rise>Get to know me</p>
+      <h2 data-split>About <em>Me</em></h2>
+    </header>
+
+    <div class="about-grid">
+      <aside class="profile card" data-rise>
+        <figure class="portrait">
+          <!-- EDIT: about portrait -->
+          <img src="assets/moazam-portrait.jpg" alt="Muhammad Moazam Shabbir" loading="lazy" width="520" height="650">
+          <figcaption class="status small"><i></i>Open to work</figcaption>
+        </figure>
+        <h3>Muhammad Moazam Shabbir</h3>
+        <p class="role">Administrative Officer &amp; CS Student</p>
+        <p class="place"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>Lahore, Pakistan</p>
+      </aside>
+
+      <div class="about-main">
+        <!-- EDIT: bio -->
+        <div class="card pad bio" data-rise>
+          <p>For the past two years I&apos;ve handled day-to-day administration in Lahore and Kasur: <strong>office operations, records, procurement, scheduling, staff support and reporting.</strong></p>
+          <p>At the Pakistan Institute of Applied and Social Sciences I ran admin for the IT Support Center, which meant <strong>two jobs at once</strong>: keeping the paperwork clean, and keeping staff and students unblocked when systems went down.</p>
+          <p>That mix is deliberate. I&apos;m finishing a <strong>BS in Computer Science</strong> at the University of Education, Lahore (2027), so I&apos;m comfortable with <strong>the filing system and the network behind it</strong>.</p>
+        </div>
+        <div class="card pad" data-rise>
+          <h3>What I Do</h3>
+          <ul class="checks">
+            <li>Office operations &amp; records</li>
+            <li>IT support administration</li>
+            <li>Procurement &amp; vendor coordination</li>
+            <li>Documentation &amp; reporting</li>
+            <li>Full-stack web development</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- EDIT: key stats (data-count is the number it counts up to) -->
+    <div class="stats" data-stagger>
+      <div class="stat card"><b><span data-count="2">0</span>+</b><span>Years in administration</span></div>
+      <div class="stat card"><b><span data-count="4">0</span></b><span>Professional roles</span></div>
+      <div class="stat card"><b><span data-count="5">0</span></b><span>Certifications</span></div>
+      <div class="stat card"><b><span data-count="3">0</span></b><span>Languages spoken</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. SKILLS ================= -->
+<section class="section" id="skills">
+  <div class="container">
+    <header class="head">
+      <p class="label" data-rise>My toolkit</p>
+      <h2 data-split>Skills &amp; <em>Tools</em></h2>
+      <p class="sub" data-rise>What I use every day, at the front desk and in the codebase.</p>
+    </header>
+    <!-- EDIT: skill groups. The number badge is the count of items in the group -->
+    <div class="skill-grid" data-stagger>
+      <article class="card skill">
+        <header><h3>Administration</h3><span class="count">04</span></header>
+        <ul>
+          <li><i>OP</i>Office Operations</li>
+          <li><i>RD</i>Records &amp; Documentation</li>
+          <li><i>PV</i>Procurement &amp; Vendors</li>
+          <li><i>SR</i>Scheduling &amp; Reporting</li>
+        </ul>
+      </article>
+      <article class="card skill">
+        <header><h3>IT Support</h3><span class="count">04</span></header>
+        <ul>
+          <li><i>FL</i>First-line Troubleshooting</li>
+          <li><i>AL</i>Asset &amp; Licence Records</li>
+          <li><i>TH</i>Ticket Handling</li>
+          <li><i>SS</i>Staff &amp; Student Support</li>
+        </ul>
+      </article>
+      <article class="card skill">
+        <header><h3>Microsoft 365</h3><span class="count">06</span></header>
+        <ul>
+          <li><i>W</i>Word</li>
+          <li><i>X</i>Excel</li>
+          <li><i>O</i>Outlook</li>
+          <li><i>T</i>Teams</li>
+          <li><i>S</i>SharePoint</li>
+          <li><i>C</i>Copilot</li>
+        </ul>
+      </article>
+      <article class="card skill">
+        <header><h3>Web Development</h3><span class="count">06</span></header>
+        <ul>
+          <li><i>R</i>React</li>
+          <li><i>N</i>Node.js</li>
+          <li><i>E</i>Express</li>
+          <li><i>M</i>MongoDB</li>
+          <li><i>TW</i>Tailwind CSS</li>
+          <li><i>3D</i>Three.js</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. SERVICES ================= -->
+<section class="section" id="services" data-scene="2">
+  <div class="container">
+    <header class="head">
+      <p class="label" data-rise>Services</p>
+      <h2 data-split>What I <em>Bring</em></h2>
+      <p class="sub" data-rise>Six areas where I add value, from the front desk to the codebase.</p>
+    </header>
+    <!-- EDIT: services -->
+    <div class="services" data-stagger>
+      <article class="service card tilt">
+        <svg class="ico" viewBox="0 0 32 32"><path d="M5 27V9l11-5 11 5v18M5 27h22M12 27v-7h8v7M11 13h2M19 13h2M11 17h2M19 17h2"/></svg>
+        <h3>Office Operations</h3>
+        <p>Executive administration, records, scheduling, and vendor and procurement coordination.</p>
+      </article>
+      <article class="service card tilt">
+        <svg class="ico" viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="16" rx="1.5"/><path d="M11 27h10M16 22v5M10 12l3 3-3 3M16 18h5"/></svg>
+        <h3>IT Support Administration</h3>
+        <p>Ticket handling, asset and licence records, and first-line troubleshooting for staff.</p>
+      </article>
+      <article class="service card tilt">
+        <svg class="ico" viewBox="0 0 32 32"><rect x="5" y="5" width="9.5" height="9.5"/><rect x="17.5" y="5" width="9.5" height="9.5"/><rect x="5" y="17.5" width="9.5" height="9.5"/><rect x="17.5" y="17.5" width="9.5" height="9.5"/></svg>
+        <h3>Microsoft 365</h3>
+        <p>Word, Excel, Outlook, Teams, SharePoint and Copilot, in daily working use.</p>
+      </article>
+      <article class="service card tilt">
+        <svg class="ico" viewBox="0 0 32 32"><path d="m11 10-7 6 7 6M21 10l7 6-7 6M18 6l-4 20"/></svg>
+        <h3>Full-Stack Development</h3>
+        <p>Web applications built and shipped end to end with Node.js, MongoDB, Express and React.</p>
+      </article>
+      <article class="service card tilt">
+        <svg class="ico" viewBox="0 0 32 32"><path d="M8 4h12l6 6v18H8zM20 4v6h6M12 16h10M12 20h10M12 24h6"/></svg>
+        <h3>Documentation &amp; Reporting</h3>
+        <p>Clear written communication with staff, management and vendors.</p>
+      </article>
+      <article class="service card tilt">
+        <svg class="ico" viewBox="0 0 32 32"><circle cx="11" cy="11" r="4"/><circle cx="22" cy="12" r="3"/><path d="M3 26c0-4.500 3.500-8 8-8s8 3.500 8 8M20 19c4.500-.600 9 2 9 7"/></svg>
+        <h3>Team Supervision</h3>
+        <p>Shift planning, call quality checks and feedback for a call-center team.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. PROJECT ================= -->
+<section class="section" id="work" data-scene="3">
+  <div class="container">
+    <header class="head">
+      <p class="label" data-rise>My work</p>
+      <h2 data-split>Featured <em>Project</em></h2>
+      <p class="sub" data-rise>My final-year project, designed, built and put live on the internet.</p>
+    </header>
+
+    <!-- EDIT: to add another project, copy this whole <article> -->
+    <article class="project card" data-rise>
+      <a class="project-shot" href="https://am-estate.netlify.app" target="_blank" rel="noopener" data-cursor="Visit" aria-label="Open the AM Estate live site">
+        <img src="assets/project-am-estate.jpg" alt="AM Estate home page: property search for sale and rent" width="1600" height="1000">
+        <span class="tag">Web</span>
+      </a>
+      <div class="project-body">
+        <p class="meta">Live &nbsp;·&nbsp; Final-year project &nbsp;·&nbsp; 2026</p>
+        <h3>AM Estate</h3>
+        <p>A <strong>full-stack real-estate listing platform</strong> for Pakistan and the UAE, where people buy, sell and rent homes, plots and commercial property.</p>
+        <ul class="checks one">
+          <li><strong>Visitors</strong> search and filter properties by purpose, type, city, price, beds and more, with a photo gallery and an area converter</li>
+          <li><strong>Members</strong> sign in with email, Google or GitHub, save favourites, contact owners and post listings with up to 10 photos</li>
+          <li><strong>Admins</strong> manage listings, users and messages from a dashboard with statistics and charts</li>
+          <li><strong>Security</strong> built in: hashed passwords, secure login cookies and rate limits on sign-in and contact forms</li>
+        </ul>
+        <ul class="facts">
+          <li><b>120 / 120</b><span>Automated API checks passed</span></li>
+          <li><b>0</b><span>Known package vulnerabilities</span></li>
+        </ul>
+        <ul class="chips"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Tailwind CSS</li><li>Three.js</li></ul>
+        <div class="cta">
+          <a class="btn btn-primary magnetic" href="https://am-estate.netlify.app" target="_blank" rel="noopener"><span>Visit Live Site</span></a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= 6. EXPERIENCE ================= -->
+<section class="section" id="experience">
+  <div class="container">
+    <header class="head">
+      <p class="label" data-rise>My journey</p>
+      <h2 data-split>Work <em>Experience</em></h2>
+    </header>
+
+    <!-- EDIT: one <li> per role, newest first -->
+    <ol class="timeline" data-stagger>
+      <li class="tl-item">
+        <div class="tl-card card pad">
+          <p class="tl-tags"><span class="pill">Aug 2026 – Present</span><span class="pill live"><i></i>Current</span></p>
+          <h3>Admin Officer</h3>
+          <p class="tl-org"><strong>Apex Skyline</strong> · Dubai real estate, on assignment from Douxl Technologies</p>
+          <ul class="ticks">
+            <li>Maintain client records, documentation and correspondence for the Apex Skyline account</li>
+            <li>Coordinate scheduling and reporting between the Lahore team and the Dubai office</li>
+            <li>Support property and listing documentation workflows</li>
+          </ul>
+        </div>
+        <span class="tl-ghost">Lahore, Pakistan</span>
+      </li>
+      <li class="tl-item">
+        <div class="tl-card card pad">
+          <p class="tl-tags"><span class="pill">Aug 2026 – Present</span><span class="pill live"><i></i>Current</span></p>
+          <h3>Administrative Officer</h3>
+          <p class="tl-org"><strong>Douxl Technologies</strong></p>
+          <ul class="ticks">
+            <li>Handle day-to-day office operations, records and internal correspondence</li>
+            <li>Manage vendor and procurement coordination</li>
+            <li>Maintain IT and asset records and provide first-line support to the team</li>
+          </ul>
+        </div>
+        <span class="tl-ghost">Lahore, Pakistan</span>
+      </li>
+      <li class="tl-item">
+        <div class="tl-card card pad">
+          <p class="tl-tags"><span class="pill">Feb 2025 – Jul 2026</span></p>
+          <h3>Administrative Officer, IT Support Center</h3>
+          <p class="tl-org"><strong>Pakistan Institute of Applied and Social Sciences (PIASS)</strong></p>
+          <ul class="ticks">
+            <li>Ran IT administration for the support center, maintaining records for systems, assets and licences</li>
+            <li>Provided first-line technical support to staff and students</li>
+            <li>Maintained institutional records, correspondence and office documentation</li>
+            <li>Coordinated repairs, servicing and procurement with external vendors</li>
+          </ul>
+        </div>
+        <span class="tl-ghost">Kasur, Pakistan</span>
+      </li>
+      <li class="tl-item">
+        <div class="tl-card card pad">
+          <p class="tl-tags"><span class="pill">Jul 2024 – Jan 2025</span></p>
+          <h3>Call Center Supervisor</h3>
+          <p class="tl-org"><strong>Alpha Tech</strong></p>
+          <ul class="ticks">
+            <li>Oversaw a team of inbound call agents, allocating shifts and tracking daily performance</li>
+            <li>Ran call monitoring and quality checks, giving agents feedback on handling and tone</li>
+            <li>Supported inbound sales targets through script guidance and escalation handling</li>
+            <li>Maintained call records and reported daily activity to management</li>
+          </ul>
+        </div>
+        <span class="tl-ghost">Lahore, Pakistan</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= 7. EDUCATION, CERTIFICATIONS, LANGUAGES ================= -->
+<section class="section" id="education" data-scene="4">
+  <div class="container">
+    <header class="head">
+      <p class="label" data-rise>Credentials</p>
+      <h2 data-split>Education &amp; <em>Certifications</em></h2>
+    </header>
+    <div class="creds" data-stagger>
+      <article class="card pad">
+        <h3>Education</h3>
+        <ul class="plist">
+          <li><b>BS Computer Science</b><span>University of Education, Lahore</span><i>2023 – 2027</i></li>
+          <li><b>FSc Pre-Engineering</b><span>Concordia College, Kasur</span><i>2021 – 2023</i></li>
+          <li><b>Schooling</b><span>District Public School &amp; Bulleh Shah Degree College, Kasur</span><i>2010 – 2020</i></li>
+        </ul>
+      </article>
+      <article class="card pad">
+        <h3>Certifications</h3>
+        <ol class="numlist">
+          <li>Communication Foundations</li>
+          <li>Learning Microsoft 365 Copilot for Work</li>
+          <li>Generative AI for Business Leaders</li>
+          <li>AI Challenges and Opportunities for Leadership</li>
+          <li>How to Keep Your Team on the Bleeding Edge of AI Innovation</li>
+        </ol>
+      </article>
+      <article class="card pad">
+        <h3>Languages</h3>
+        <ul class="plist">
+          <li><b>Urdu</b><span>Native or bilingual</span></li>
+          <li><b>Punjabi</b><span>Native or bilingual</span></li>
+          <li><b>English</b><span>Professional working</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 8. CONTACT ================= -->
+<section class="section" id="contact" data-scene="5">
+  <div class="container">
+    <header class="head">
+      <p class="label" data-rise>Get in touch</p>
+      <h2 data-split>Let&apos;s <em>Talk</em></h2>
+      <p class="sub" data-rise>Open to <strong>administrative and IT-administration roles</strong> in Lahore or remote.</p>
+    </header>
+
+    <div class="contact-grid">
+      <!-- EDIT: contact details (WhatsApp number in the wa.me link, email address, LinkedIn) -->
+      <div class="info" data-stagger>
+        <a class="info-row card" href="mailto:moazam.cyberops@gmail.com">
+          <svg class="ico" viewBox="0 0 32 32"><rect x="4" y="8" width="24" height="17" rx="2"/><path d="m4 10 12 9 12-9"/></svg>
+          <span><small>Email</small><b>moazam.cyberops@gmail.com</b></span>
+        </a>
+        <a class="info-row card" href="https://wa.me/923240456320" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 32 32"><path d="M5 27l1.800-5.600A11 11 0 1 1 11 25.500L5 27z"/><path d="M12 12.500c0 4 3 7 7 7"/></svg>
+          <span><small>WhatsApp</small><b>+92 324 0456320</b></span>
+        </a>
+        <a class="info-row card" href="https://www.linkedin.com/in/muhammadmoazam-shabbir" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 32 32"><rect x="4" y="4" width="24" height="24" rx="3"/><path d="M10 14v8M10 10v.500M15 22v-5a3 3 0 0 1 6 0v5M15 14v8"/></svg>
+          <span><small>LinkedIn</small><b>Muhammad Moazam Shabbir</b></span>
+        </a>
+        <div class="info-row card">
+          <svg class="ico" viewBox="0 0 32 32"><path d="M16 28s9-8 9-14.500a9 9 0 0 0-18 0C7 20 16 28 16 28z"/><circle cx="16" cy="13.500" r="3"/></svg>
+          <span><small>Based in</small><b>Lahore, Punjab, Pakistan</b></span>
+        </div>
+      </div>
+
+      <!-- The form opens the visitor's email app with the message filled in (no server needed) -->
+      <form class="form card pad" id="form" data-rise novalidate>
+        <div class="two">
+          <div class="field"><label for="fName">Name</label><input id="fName" name="name" placeholder="Your name" required autocomplete="name"></div>
+          <div class="field"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" placeholder="you@example.com" required autocomplete="email"></div>
+        </div>
+        <div class="field"><label for="fMsg">Message</label><textarea id="fMsg" name="message" placeholder="How can I help?" required rows="6"></textarea></div>
+        <button class="btn btn-primary wide" type="submit"><span>Send Message</span></button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-in">
+    <a class="brand" href="#hero" aria-label="Back to top"><b>MS</b><span>Muhammad Moazam</span></a>
+    <p>© <span id="year">2026</span> Muhammad Moazam Shabbir &nbsp;·&nbsp; Lahore, Pakistan</p>
+    <a class="sq" href="#hero" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+  </div>
+</footer>
+
+<!-- ===== Libraries (CDN): GSAP + ScrollTrigger, Lenis, Three.js ===== -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+<script type="module" src="js/scene.js"></script>
+</body>
+</html>
